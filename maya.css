@@ -1,0 +1,24 @@
+@import url('https://fonts.googleapis.com/css2?family=Federant&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.main {
+    height: 60vh;
+    width: 80vh;
+}
+
+.img {
+    width: 60%;
+}
+
+.songname {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#progress {
+    width: 30vw;
+}

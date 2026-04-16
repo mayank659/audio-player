@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>audio player</title>
+    <link rel="stylesheet" href="maya.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body class="vh-100 d-flex align-items-center justify-content-center bg-dark flex-column gap-3">
+    <h1 class="text-danger">Audio player</h1>
+    <div class="main bg-success rounded-5 d-flex justify-content-center align-items-center flex-column gap-3">
+        <h1 class="text-white fw-bold songname"><span id="text">Finding her 💗</span></h1>
+        <div class="img">
+            <img src="1.jpg" alt="Finding her" class="img-fluid rounded-5" id="banner">
+        </div>
+        <input type="range" name="progress" id="progress" value="0">
+<div class="control d-flex gap-2 text-white">
+<i class="fa-solid fa-2x fa-backward" id="backward"></i>
+<i class="fa-solid fa-2x fa-play" id="player"></i>
+<i class="fa-solid fa-2x fa-forward" id="forward"></i>
+</div>
+    </div>
+   <!--  <audio controls>
+        <source src="1.mp3" type="audio/mpeg">
+    </audio> -->
+    <script src="maya.js"></script>
+</body>
+
+</html>
