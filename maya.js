@@ -10,7 +10,8 @@ let songs=[
     {songname:"Finding her 💗", path:"1.mp3", cover:"1.jpg"},
      {songname:"Aaj ki raat 🦋", path:"2.mp3", cover:"2.jpg"},
       {songname:"tumko chaunga 👺", path:"3.mp3", cover:"3.jpg"},
-       {songname:"Agar tum sath ho 💕", path:"4.mp3", cover:"4.jpg"}
+       {songname:"Agar tum sath ho 💕", path:"4.mp3", cover:"4.jpg"},
+       {songname:"Solid Body", path:"5.webm", cover:"5.jpg"}
 ]
 play.addEventListener("click",
     function(e){
