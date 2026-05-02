@@ -11,7 +11,8 @@ let songs=[
      {songname:"Aaj ki raat 🦋", path:"2.mp3", cover:"2.jpg"},
       {songname:"tumko chaunga 👺", path:"3.mp3", cover:"3.jpg"},
        {songname:"Agar tum sath ho 💕", path:"4.mp3", cover:"4.jpg"},
-       {songname:"Solid Body", path:"5.webm", cover:"5.jpg"}
+       {songname:"Solid Body", path:"5.webm", cover:"5.jpg"},
+       {songname:"Love Dose", path:"6.m4a", cover:"6.jpg"}
 ]
 play.addEventListener("click",
     function(e){
